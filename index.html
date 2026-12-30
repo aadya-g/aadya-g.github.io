@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Aadya Ganjigunta</title>
+<meta name="claude:search" content="Portfolio of Aadya Ganjigunta, a computer science and data science student at UW-Madison. Dark plum theme: glossy burgundy, purple and rose blobs drift behind dark panels and follow the cursor. Has a small portrait, a list of selected work, and tabs for work, projects and about.">
+<meta name="description" content="Portfolio of Aadya Ganjigunta, computer science and data science student at UW-Madison working in AI research and software.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:Schibsted;src:url(schibsted.woff2) format('woff2');font-weight:400 900;font-display:swap}
+/* Deep plum ground, burgundy blobs, rose accent */
+:root{--ink:#faeff4;--soft:#cdb0c2;--line:#54304f;--bg:#1c0a1d;--panel:#2a122b;--rose:#f596b4}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);color-scheme:dark;font:17px/1.6 Schibsted,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:600;line-height:1.1;letter-spacing:-.025em;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,3vw,38px)}h3{font-size:clamp(20px,1.8vw,24px);letter-spacing:-.015em}
+p{margin:0;max-width:62ch;text-wrap:pretty}a{color:inherit;text-underline-offset:.25em;text-decoration-thickness:1px}a:hover{color:var(--rose)}
+.in{max-width:1240px;margin:auto;padding-inline:clamp(20px,4vw,48px)}.band{padding-block:clamp(60px,8vw,112px)}
+.soft{color:var(--soft)}.view[hidden]{display:none}
+:focus-visible{outline:2px solid var(--rose);outline-offset:4px}
+#blobs{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.sheet{background:var(--panel);border-radius:clamp(24px,3.5vw,48px);max-width:1360px;margin-inline:auto;width:calc(100% - clamp(16px,3vw,48px))}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<canvas id="blobs" aria-hidden="true"></canvas>
+
+<style>
+header{position:sticky;top:12px;z-index:9;width:calc(100% - clamp(16px,3vw,48px));max-width:1360px;margin:12px auto 0;background:#2a122bd9;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-radius:99px}
+header .in{display:flex;align-items:center;justify-content:space-between;gap:12px;height:60px;padding-inline:clamp(18px,2.6vw,36px) 8px}
+header a{text-decoration:none}.name{font-weight:600;letter-spacing:-.01em}
+nav{display:flex;gap:2px}
+nav a{line-height:44px;padding:0 clamp(10px,1.5vw,20px);border-radius:99px;transition:background .25s,color .25s}nav a:hover{color:var(--ink);background:#ffffff1a}nav a[aria-current]{background:var(--ink);color:var(--bg)}
+@media(max-width:560px){.name span{display:none}nav a{font-size:15px}}
+</style>
+<header><div class="in"><a class="name" href="#home">Aadya<span> Ganjigunta</span></a>
+<nav aria-label="Main"><a href="#home">Home</a><a href="#work">Work</a><a href="#projects">Projects</a><a href="#about">About</a></nav></div></header>
+
+<main>
+<section class="view" id="home">
+<style>
+.hero{min-height:calc(100svh - 72px);max-height:860px;display:flex;flex-direction:column;justify-content:center;padding-block:40px 72px}
+.hero h1{font-size:clamp(54px,10.8vw,156px);font-weight:700;line-height:1;letter-spacing:-.055em;margin-left:-.05em}
+.intro{display:flex;align-items:center;gap:clamp(20px,3vw,40px);margin-top:clamp(32px,5vw,60px)}
+.intro img{flex:none;width:clamp(104px,12vw,168px);height:auto;aspect-ratio:1;object-fit:cover;border-radius:58% 42% 45% 55%/48% 56% 44% 52%;animation:morph 14s ease-in-out infinite alternate}
+@keyframes morph{50%{border-radius:42% 58% 60% 40%/56% 42% 58% 44%}to{border-radius:52% 48% 38% 62%/42% 58% 42% 58%}}
+.hero p{font-size:clamp(18px,1.9vw,25px);line-height:1.4;max-width:31ch;font-weight:500}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:clamp(28px,3vw,40px)}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:500;border-radius:99px;transition:background .25s}.btn:hover{background:var(--rose);color:var(--bg)}
+@media(max-width:480px){.btn{padding:0 17px;font-size:16px}.acts{gap:8px}}
+.btn.lite{background:#4a2549;color:var(--ink)}.btn.lite:hover{background:var(--rose);color:var(--bg)}
+</style>
+<div class="in hero"><h1>Aadya Ganjigunta</h1>
+<div class="intro"><img src="portrait.jpg" alt="Portrait of Aadya by a lake" width="560" height="560"><p>Computer science and data science student at UW-Madison, working in AI research and software.</p></div>
+<div class="acts"><a class="btn" href="#work">View my work</a><a class="btn lite" href="https://www.linkedin.com/in/aadyaganjigunta/">LinkedIn</a><a class="btn lite" href="https://github.com/aadya-g">GitHub</a></div></div>
+
+<style>
+.rows{margin-top:36px;border-bottom:1px solid var(--line)}
+.rows a{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr) auto;gap:8px 40px;align-items:baseline;padding:26px 0;border-top:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.rows a{position:relative;isolation:isolate;transition:padding .35s cubic-bezier(.2,.8,.2,1)}
+.rows a::before{content:"";position:absolute;z-index:-1;inset:-1px -22px;border-radius:26px;background:var(--c);opacity:0;transform:scaleX(.96);transition:opacity .25s,transform .35s cubic-bezier(.2,.8,.2,1)}
+.rows a:hover::before,.rows a:focus-visible::before{opacity:1;transform:none}.rows a:hover{padding-inline:12px;color:var(--ink)}.rows a:hover span{color:var(--ink)}.rows span{color:var(--soft);font-variant-numeric:tabular-nums}
+@media(max-width:700px){.rows a{grid-template-columns:1fr auto;padding:22px 0}.rows p{grid-column:1/-1;grid-row:2}}
+</style>
+<div class="sheet"><div class="band"><div class="in"><h2>Selected work</h2><div class="rows" id="rows"></div></div></div>
+
+<style>
+.split{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:24px clamp(24px,5vw,72px)}
+.split+.split{margin-top:clamp(48px,6vw,80px);padding-top:clamp(48px,6vw,80px);border-top:1px solid var(--line)}
+.split p+p{margin-top:16px}.big p{font-size:clamp(19px,1.7vw,22px);line-height:1.5}
+.awards{display:grid;gap:24px;margin:0}.awards dt{font-weight:600;font-size:20px;letter-spacing:-.01em}.awards dd{margin:4px 0 0;color:var(--soft)}
+@media(max-width:760px){.split{grid-template-columns:1fr}}
+</style>
+<div class="band" style="padding-top:0"><div class="in split"><h2>Recognition</h2><dl class="awards">
+<div><dt>3rd place, SurgVU challenge</dt><dd>MICCAI 2026</dd></div>
+<div><dt>Best Methodology Report, SurgVU challenge</dt><dd>MICCAI 2026</dd></div>
+<div><dt>Best Website, Theta Tau</dt><dd>Among 94+ chapters nationwide</dd></div></dl></div></div></div>
+<div class="band"><div class="in split big"><h2>About</h2><div>
+<p>I grew up in the Bay Area and am now completing two degrees at UW-Madison. My interests are large language models, computer vision, multimodal AI and reinforcement learning.</p>
+<p><a href="#about">More about me</a></p></div></div></div>
+</section>
+
+<style>
+.head{padding-block:clamp(56px,8vw,112px) clamp(36px,5vw,64px)}
+.head h1{font-size:clamp(60px,12vw,168px);font-weight:700;letter-spacing:-.055em;line-height:.9;margin-left:-.05em}
+.sheet .entry:first-child{border-top:0}.gap{height:clamp(48px,7vw,96px)}
+.entry{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:24px clamp(24px,5vw,72px);padding-block:clamp(44px,5.5vw,76px);border-top:1px solid var(--line)}
+.entry>div:first-child{align-self:start;position:sticky;top:100px}
+.entry h2+p{margin-top:12px}
+.sum{font-size:clamp(19px,1.7vw,22px);line-height:1.5}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:32px 0;padding:0}
+.figs b{display:block;font-size:clamp(24px,2.6vw,32px);font-weight:600;line-height:1.1;letter-spacing:-.03em;margin-bottom:6px}
+.figs div{font-size:15px;line-height:1.4;color:var(--soft)}.figs b{color:var(--ink)}
+.figs:empty{margin:12px 0}
+.entry ul{margin:0;padding-left:1.1em;display:grid;gap:12px;max-width:66ch}.entry li::marker{color:var(--rose)}
+.tools{margin-top:26px;font-size:16px;color:var(--soft)}
+.entry .more{margin-top:18px}
+@media(max-width:760px){.entry{grid-template-columns:1fr}.entry>div:first-child{position:static}}
+.old{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:36px clamp(24px,4vw,56px);margin-top:36px}.old p{margin-top:8px}
+</style>
+<section class="view" id="work" hidden><div class="in"><div class="head"><h1>Work</h1></div></div><div class="sheet"><div class="in" data-entries="work"></div></div><div class="gap"></div></section>
+
+<section class="view" id="projects" hidden><div class="in"><div class="head"><h1>Projects</h1></div></div><div class="sheet"><div class="in" data-entries="projects"></div></div><div class="gap"></div>
+<div class="band sheet"><div class="in"><h2>Earlier projects</h2><div class="old">
+<div><h3>Volleyball activity recognition</h3><p class="soft">2025</p><p>A convolutional network that classifies player actions from images and returns feedback on technique. Built with Keras and OpenCV through Inspirit AI.</p></div>
+<div><h3>Virtual dentist</h3><p class="soft">2024</p><p>Senior project with a local dental clinic: a chatbot prototype that helps patients describe concerns before a visit. <a href="https://basisindependent.com/schools/ca/silicon-valley/academics/the-senior-year/senior-projects/aadya-g/?results=1">Project blog</a></p></div>
+<div><h3>Music recommendation chatbot</h3><p class="soft">2022</p><p>A Python chatbot that suggests songs by mood across 20+ genres.</p></div></div></div></div><div class="gap"></div></section>
+
+<section class="view" id="about" hidden><div class="in"><div class="head"><h1>About</h1></div></div>
+<style>.pairs{display:grid;grid-template-columns:1fr 1fr;gap:28px 40px}.pairs h3,.stack h3{font-size:19px;margin-bottom:6px}.stack{display:grid;gap:28px}@media(max-width:520px){.pairs{grid-template-columns:1fr}}</style>
+<div class="sheet band"><div class="in">
+<div class="split big"><h2>Background</h2><div>
+<p>I grew up in the Bay Area, where I became interested in technology early. At UW-Madison I study computer science and data science, and most of my work is in applied AI: language models, computer vision, and systems that combine them.</p>
+<p>Alongside research, I manage finances for my engineering fraternity and lead its website.</p></div></div>
+<div class="split"><h2>Education</h2><div class="stack">
+<div><h3>University of Wisconsin-Madison</h3><p>B.S. in Computer Science, B.S. in Data Science</p><p class="soft" style="margin-top:0">Class of 2028</p></div>
+<div><h3>Relevant courses</h3><p>Machine Learning and Statistical Pattern Recognition, Computer Algorithms, Human-Computer Interaction, Machine Organization and Programming, Data Science Modeling II, Discrete Mathematics, Linear Algebra, Concepts of Data and Information Science, Computer Sciences Capstone</p></div></div></div>
+<div class="split"><h2>Skills</h2><div class="pairs">
+<div><h3>Languages and frameworks</h3><p>Python (NumPy, Pandas, PyTorch), Java, C, React</p></div>
+<div><h3>AI and vision</h3><p>Hugging Face Transformers, VLMs, QLoRA, RAG, YOLO, OpenCV</p></div>
+<div><h3>Cloud and compute</h3><p>AWS (Bedrock), Azure, HPC (HTCondor, Slurm), Docker, Git</p></div>
+<div><h3>Integration</h3><p>MCP, FHIR</p></div></div></div>
+<div class="split"><h2>Outside work</h2><p>I have played volleyball for over eight years, run regularly, and host a book podcast. I also travel when I can; Iceland is a favorite.</p></div>
+</div></div><div class="gap"></div></section>
+</main>
+
+<style>
+footer{background:#110512;color:var(--ink);border-radius:clamp(24px,3.5vw,48px) clamp(24px,3.5vw,48px) 0 0}
+#still{font:inherit;color:var(--soft);background:none;border:0;padding:0;cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.25em}footer .in{display:flex;flex-wrap:wrap;gap:24px 60px;justify-content:space-between;align-items:baseline;padding-block:clamp(44px,5vw,68px)}
+footer a:hover{color:var(--rose)}footer .mail{font-size:clamp(20px,2.4vw,28px);letter-spacing:-.02em}footer div div{display:flex;flex-wrap:wrap;gap:12px 28px}footer :focus-visible{outline-color:#fff}
+</style>
+<footer><div class="in"><a class="mail" href="mailto:ganjigunta@wisc.edu">ganjigunta@wisc.edu</a><div><a href="https://www.linkedin.com/in/aadyaganjigunta/">LinkedIn</a><a href="https://github.com/aadya-g">GitHub</a><button id="still">Pause background</button></div></div></footer>
+
+<script>
+{
+/* ---------- Edit your work here. "one" is the homepage line. ---------- */
+const ENTRIES=[
+ {id:'opscribe',tab:'work',name:'OpScribe-AI',role:'Undergraduate research assistant, UW-Madison CBML Lab',when:'May 2026 to present',year:'2026',one:'AI research on surgical video at the CBML Lab.',
+  sum:'A multi-agent system that turns surgical video into operative reports, with each finding linked to timestamped evidence.',
+  figs:[['3rd place','MICCAI 2026 SurgVU, with Best Methodology Report'],['238','surgeries in the evaluation benchmark, across 10 datasets'],['8,800+','question-answer pairs prepared for training']],
+  pts:['Engineered claim verification, patient history from the health record, and evidence-linked report generation.','Developed evaluation scripts that score tool, anatomy and phase identification against ground-truth annotations over full surgeries.','Fine-tuned large vision-language models with QLoRA on question-answer pairs built from raw surgical annotations.','Built the SurgVU system, combining CNNs, object detection, motion analysis and a fine-tuned 7B vision-language model.'],tools:'PyTorch, Hugging Face, QLoRA'},
+ {id:'kohler',tab:'work',name:'Kohler Co.',role:'Cybersecurity intern',when:'May to August 2026',year:'2026',one:'AI agents and automation for enterprise security.',
+  sum:'AI agents and workflow automation for the enterprise security team.',
+  figs:[['60-80%','reduction in manual review effort'],['33%','increase in knowledge answer rate'],['141+','certificates covered by automated renewal']],
+  pts:['Developed three Copilot Studio agents: an architecture review assistant, an IoT360 security assessment assistant, and an AI threat hunter supporting 24/7 automated investigations.','Designed, tested and integrated workflows across Cortex XSIAM and ServiceNow, validating APIs, data flows and automation logic.','Integrated Sectigo with Microsoft IIS to automate SSL/TLS certificate issuance and renewal.'],tools:'Copilot Studio, Cortex XSIAM, ServiceNow, Sectigo, IIS'},
+ {id:'thetatau',tab:'work',name:'Theta Tau, Xi Chapter',role:'Website lead and finance lead',when:'December 2024 to present',year:'2024',one:'Chapter website and finances for 100+ members.',
+  sum:'Website and finances for a professional engineering fraternity.',
+  figs:[['Best Website','among 94+ chapters nationwide'],['90%','fewer page load errors'],['1000%','increase in site traffic']],
+  pts:['Modernized and maintain the chapter’s official website.','Manage dues, reimbursements and budget allocation for 100+ members.','Simplified the proposal process for 25+ chairs with a standard template and access to past proposals.'],link:['Website source code','https://github.com/aadya-g/theta-tau']},
+ {id:'doit',tab:'work',name:'UW-Madison DoIT',role:'Tech consultant',when:'April to September 2025',
+  sum:'Technical support for a campus of 50,000+ students, faculty and staff.',figs:[],
+  pts:['Resolved 30+ requests per day across hardware, software, account access and networking.','Documented troubleshooting steps and escalated issues that needed specialist support.']},
+ {id:'lab3l',tab:'projects',name:'lab3l',role:'Capstone with Holos Inc.',when:'2026',year:'2026',one:'Apple Vision Pro teleoperation for robot training data.',
+  sum:'A system for controlling two simulated robot hands with Apple Vision Pro hand tracking and recording the demonstrations as robot training data.',
+  figs:[['10K+','labeled training frames generated'],['25','joints tracked per hand'],['37','automated tests']],
+  pts:['Developed the control and recording system in Python and MuJoCo, saving demonstrations as 100 Hz HDF5 datasets.','Built six tabletop manipulation tasks with scripted demos and automated success and phase labeling.','Implemented seeded domain randomization of placement, mass and friction that rejects overlapping or unreachable layouts.'],tools:'Python, MuJoCo, Apple Vision Pro, HDF5'},
+ {id:'wattbot',tab:'projects',name:'WattBot',role:'UW-Madison Machine Learning Marathon',when:'2025',year:'2025',one:'Cited answers on the energy, water and carbon cost of AI.',
+  sum:'A retrieval-augmented generation system that answers questions about the environmental footprint of AI and cites its sources.',
+  figs:[['280+','questions answered'],['32','source documents cited']],
+  pts:['Built the PDF ingestion pipeline in Python, automating downloads and extracting text with PyPDF2 and tables with Camelot.','Split documents into overlapping JSON chunks and prototyped BM25 ranking for retrieval.'],tools:'Python, PyPDF2, Camelot, BM25'}
+];
+/* ---------- Background blobs. Each tab has its own colors and arrangement; the blobs flow between them. ---------- */
+const WINE=[.50,.07,.21],PLUM=[.33,.13,.43],ROSE=[.59,.11,.28],DUSK=[.24,.09,.32];
+const MOODS={ /* per blob: x, y (0 to 1 of the screen), size */
+ home:{c:[PLUM,WINE,ROSE,DUSK,PLUM,WINE],p:[[.86,.22,.30],[.72,.62,.22],[.94,.80,.24],[.42,.06,.17],[.12,.98,.22],[.54,.90,.12]]},
+ work:{c:[PLUM,DUSK,PLUM,ROSE,DUSK,PLUM],p:[[.74,.10,.27],[.94,.46,.26],[.05,.62,.22],[.54,.30,.13],[.24,.98,.24],[.82,.95,.20]]},
+ projects:{c:[WINE,ROSE,WINE,PLUM,ROSE,WINE],p:[[.90,.16,.29],[.66,.32,.18],[.04,.70,.22],[.78,.62,.15],[.94,.92,.24],[.34,.98,.18]]},
+ about:{c:[ROSE,PLUM,ROSE,WINE,DUSK,ROSE],p:[[.80,.26,.31],[.96,.72,.22],[.08,.86,.25],[.58,.10,.13],[.40,.96,.18],[.02,.40,.14]]}};
+let mood=()=>{};
+{const cv=document.getElementById('blobs'),gl=cv.getContext('webgl',{antialias:false,alpha:false});
+if(gl){
+ const FS=`precision highp float;uniform vec2 R;uniform vec3 B[7];uniform vec3 C[7];
+ void main(){vec2 p=gl_FragCoord.xy/R.y;float f=0.,w=0.;vec2 g=vec2(0.);vec3 c=vec3(0.);
+ for(int i=0;i<7;i++){vec2 d=p-B[i].xy;float q=dot(d,d)+.0004,k=B[i].z*B[i].z/q;f+=k;g-=2.*k*d/q;float m=k*k;c+=C[i]*m;w+=m;}
+ c/=w;vec3 base=vec3(.110,.039,.114);float px=length(g)/R.y;float a=smoothstep(1.-px,1.+px,f);
+ float h=clamp(1.-1./f,0.,1.);vec3 n=normalize(vec3(-g/(length(g)+3.)*1.3*pow(1.-h,1.6),.35+h));
+ float l=dot(n,normalize(vec3(-.5,.7,.75)));c+=.10*(l-.6);c=mix(c,vec3(1.,.72,.84),.34*pow(max(l,0.),14.)*(1.-h));
+ float s=smoothstep(.45,1.,f)*(1.-a);base=mix(base,c,.30*s);
+ gl_FragColor=vec4(mix(base,c,a),1.);}`;
+ const sh=(t,x)=>{const o=gl.createShader(t);gl.shaderSource(o,x);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))console.error(gl.getShaderInfoLog(o));return o},pr=gl.createProgram();
+ gl.attachShader(pr,sh(gl.VERTEX_SHADER,'attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}'));gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,FS));gl.linkProgram(pr);gl.useProgram(pr);
+ gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);gl.enableVertexAttribArray(0);gl.bindAttribLocation(pr,0,'a');gl.vertexAttribPointer(gl.getAttribLocation(pr,'a'),2,gl.FLOAT,false,0,0);
+ const uR=gl.getUniformLocation(pr,'R'),uB=gl.getUniformLocation(pr,'B'),uC=gl.getUniformLocation(pr,'C');
+ let goal=MOODS.home,first=true,on=!matchMedia('(prefers-reduced-motion:reduce)').matches,raf=0,time=20,last=0,mx=.7,my=.4,cx=.7,cy=.4,near=0;
+ const cur=goal.p.map((p,i)=>[...p,...goal.c[i]]);
+ const draw=()=>{const A=cv.width/cv.height,size=Math.min(1,.5+A*.4),b=[],c=[];
+  cur.forEach((q,i)=>{const t=time*(.16+i*.023),sx=Math.sin(t+i*2.1)*.09+Math.sin(t*.6+i)*.05,sy=Math.cos(t*.8+i*1.7)*.11;
+   b.push((q[0]+sx/Math.max(A,.8))*A,1-q[1]+sy,q[2]*size*.62*(1+.1*Math.sin(t*1.3+i)));c.push(q[3],q[4],q[5])});
+  b.push(cx*A,1-cy,.055*near);c.push(...(goal.c[0]));
+  gl.viewport(0,0,cv.width,cv.height);gl.uniform2f(uR,cv.width,cv.height);gl.uniform3fv(uB,b);gl.uniform3fv(uC,c);gl.drawArrays(gl.TRIANGLES,0,3)};
+ const ease=k=>{cur.forEach((q,i)=>[...goal.p[i],...goal.c[i]].forEach((v,j)=>q[j]+=(v-q[j])*k))};
+ const tick=now=>{const dt=Math.min((now-last)/1000,.05);last=now;time+=dt;ease(1-Math.exp(-dt*2.6));const m=1-Math.exp(-dt*4);cx+=(mx-cx)*m;cy+=(my-cy)*m;draw();raf=on&&!document.hidden?requestAnimationFrame(tick):0};
+ const go=()=>{if(on&&!raf&&!document.hidden){last=performance.now();raf=requestAnimationFrame(tick)}};
+ const fit=()=>{const d=Math.min(devicePixelRatio||1,1.5);cv.width=Math.max(1,cv.clientWidth*d);cv.height=Math.max(1,cv.clientHeight*d);draw()};
+ mood=id=>{goal=MOODS[id]||MOODS.home;if(first||!on)ease(1);first=false;draw();go()};
+ addEventListener('pointermove',e=>{if(e.pointerType==='mouse'){mx=e.clientX/innerWidth;my=e.clientY/innerHeight;near=1}},{passive:true});
+ document.addEventListener('visibilitychange',go);new ResizeObserver(fit).observe(cv);
+ const still=document.getElementById('still'),name=()=>still.textContent=on?'Pause background':'Play background';still.onclick=()=>{on=!on;name();go()};name();
+}else document.getElementById('still').hidden=true}
+
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+$$('[data-entries]').forEach(b=>b.innerHTML=ENTRIES.filter(e=>e.tab===b.dataset.entries).map(e=>`<article class="entry" id="${e.id}"><div><h2>${e.name}</h2><p>${e.role}</p><p class="soft">${e.when}</p></div>
+<div><p class="sum">${e.sum}</p><div class="figs">${e.figs.map(f=>`<div><b>${f[0]}</b>${f[1]}</div>`).join('')}</div><ul>${e.pts.map(p=>`<li>${p}</li>`).join('')}</ul>${e.tools?`<p class="tools">${e.tools}</p>`:''}${e.link?`<p class="more"><a href="${e.link[1]}">${e.link[0]}</a></p>`:''}</div></article>`).join(''));
+$('#rows').innerHTML=['opscribe','lab3l','kohler','wattbot','thetatau'].map(i=>ENTRIES.find(e=>e.id===i)).map((e,i)=>`<a href="#${e.id}" style="--c:${['#6b1838','#4f2262','#6b1838','#4f2262','#6b1838'][i]}"><h3>${e.name}</h3><p>${e.one}</p><span>${e.year}</span></a>`).join('');
+/* Tabs: #work, #projects and #about show a page; #lab3l and the like open that entry. */
+const show=()=>{const t=document.getElementById(location.hash.slice(1))||$('#home'),v=t.closest('.view')||$('#home');
+ $$('.view').forEach(s=>s.hidden=s!==v);
+ $$('nav a').forEach(a=>a.getAttribute('href')==='#'+v.id?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ document.title=v.id==='home'?'Aadya Ganjigunta':v.querySelector('h1').textContent+' | Aadya Ganjigunta';
+ t===v?scrollTo(0,0):t.scrollIntoView();mood(v.id)};
+addEventListener('hashchange',show);show();
+}
+</script>
+</body>
+</html>
